@@ -13,6 +13,12 @@
                 Aspect="AspectFit"
                 SemanticProperties.Description="dot net bot in a race car number eight" />
 
+            <Label Text="Marca do Veículo:" />
+            <Entry x:Name="txt_marca" Placeholder="Exemplo: Ford, Fiat etc." />
+
+            <Label Text="Modelo do Veículo:" />
+            <Entry x:Name="txt_modelo" Placeholder="Exemplo: Ford K, Fiat Uno etc." />
+
             <Label Text="Preço do Etanol:" />
             <Entry x:Name="txt_etanol" Placeholder="R$ " />
 
